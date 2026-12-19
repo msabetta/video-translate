@@ -1,0 +1,4 @@
+# Correzioni manuali sul testo del file revisionato.
+# Formato: vecchio testo -> nuovo testo
+# Esempio (da sostituire con le correzioni reali):
+# Acquista la reputazione al prezzo del lavoro -> Si ottiene la reputazione a costo di fatica

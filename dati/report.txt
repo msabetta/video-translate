@@ -1,0 +1,31 @@
+Segmenti in ingresso: 7775
+Segmenti in uscita:   3071
+Gruppi uniti:         4704
+Correzioni applicate: 13
+
+[31] culturana.
+    -> culterana.
+[33] Garacian decise di disobbedire nuovamente alla gerarchia e pubblicò le parti, seconda
+    -> Gracián decise di disobbedire nuovamente alla gerarchia e pubblicò le parti, seconda
+[34] e la terza, di El Críticón, pubblicata sotto il nome di suo fratello, Lorenzo de Garacian.
+    -> e la terza, di El Críticón, pubblicata sotto il nome di suo fratello, Lorenzo de Gracián.
+[44] L’eroe, Il discreto, L’oracolo manuale e L’arte della prudenza, in cui offre consigli
+    -> L’eroe, Il discreto, L’Oracolo manuale e L’arte della prudenza, in cui offre consigli
+[52] e ha esercitato un'influenza duratura attraverso pensatori come La Roche-Foucault o Schopenhauer.
+    -> e ha esercitato un'influenza duratura attraverso pensatori come La Rochefoucauld o Schopenhauer.
+[54] Il successo odierno dell’oracolo manuale: meglio le quintessenze che i discorsi confusi.
+    -> Il successo odierno dell’Oracolo manuale: meglio le quintessenze che i discorsi confusi.
+[67] ben presto e in seguito con caratteri così diversi come quelli di Madame de Sablé, La Roche Foucault,
+    -> ben presto e in seguito con caratteri così diversi come quelli di Madame de Sablé, La Rochefoucauld,
+[69] Schopenhauer, grazie al quale i suoi aforismi giunsero a un altro grande genio, Fierdrix Nietzsche.
+    -> Schopenhauer, grazie al quale i suoi aforismi giunsero a un altro grande genio, Friedrich Nietzsche.
+[70] In Spagna, nonostante alcuni alti e bassi, la presenza dell’oracolo manuale fa parte del panorama
+    -> In Spagna, nonostante alcuni alti e bassi, la presenza dell’Oracolo manuale fa parte del panorama
+[93] all'indovino, al guru. Cosa offre esattamente, allora, l'oracolo manuale per suscitare tanto
+    -> all'indovino, al guru. Cosa offre esattamente, allora, l'Oracolo manuale per suscitare tanto
+[99] fortunato, oracolo manuale e arte della prudenza. Queste due parti del titolo sono entrambe
+    -> fortunato, Oracolo manuale e arte della prudenza. Queste due parti del titolo sono entrambe
+[171] L'oracolo manuale è sempre infieri, si sta formando e sta assumendo corpo e sostanza
+    -> L'Oracolo manuale è sempre infieri, si sta formando e sta assumendo corpo e sostanza
+[7772] hai ascoltato l'oracolo manuale
+    -> hai ascoltato l'Oracolo manuale

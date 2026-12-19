@@ -1,0 +1,19 @@
+Segmenti in ingresso: 7775
+Segmenti in uscita:   3071
+Gruppi uniti:         4704
+Correzioni applicate: 7
+
+[31] culturana.
+    -> culterana.
+[33] Garacian decise di disobbedire nuovamente alla gerarchia e pubblicò le parti, seconda
+    -> Gracián decise di disobbedire nuovamente alla gerarchia e pubblicò le parti, seconda
+[34] e la terza, di El Críticón, pubblicata sotto il nome di suo fratello, Lorenzo de Garacian.
+    -> e la terza, di El Críticón, pubblicata sotto il nome di suo fratello, Lorenzo de Gracián.
+[50] sparisci.
+    -> sparisce.
+[52] e ha esercitato un'influenza duratura attraverso pensatori come La Roche-Foucault o Schopenhauer.
+    -> e ha esercitato un'influenza duratura attraverso pensatori come La Rochefoucauld o Schopenhauer.
+[67] ben presto e in seguito con caratteri così diversi come quelli di Madame de Sablé, La Roche Foucault,
+    -> ben presto e in seguito con caratteri così diversi come quelli di Madame de Sablé, La Rochefoucauld,
+[69] Schopenhauer, grazie al quale i suoi aforismi giunsero a un altro grande genio, Fierdrix Nietzsche.
+    -> Schopenhauer, grazie al quale i suoi aforismi giunsero a un altro grande genio, Friedrich Nietzsche.

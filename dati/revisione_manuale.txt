@@ -1,0 +1,319 @@
+# Righe da revisionare manualmente
+Totale: 79
+Criteri: frammento di 2 parole o meno; frase che termina con articolo/preposizione; parole inglesi.
+
+[6] 00:00:37,510 --> 00:00:44,550
+  testo: di Huesca, dopodiché nel 1619 entrò nella Compagnia di Gesù, probabilmente a
+  motivo: termina con articolo o preposizione
+
+[11] 00:01:04,670 --> 00:01:10,630
+  testo: come docente, e che la sua successiva esperienza presso la scuola di Huesca gli ha permesso di entrare a far parte di
+  motivo: termina con articolo o preposizione
+
+[13] 00:01:13,790 --> 00:01:19,670
+  testo: Dotato di grande intelligenza e di un’eloquenza al tempo stesso ricca e limpida, a partire da
+  motivo: termina con articolo o preposizione
+
+[25] 00:02:24,310 --> 00:02:33,030
+  testo: La sua opera più famosa, *El Críticón*, fu pubblicata nel 1651 con lo pseudonimo di García de Marlónes, a
+  motivo: termina con articolo o preposizione
+
+[26] 00:02:33,030 --> 00:02:39,230
+  testo: Il significato del suo nome, un’apparenza che non è riuscita a impedire l’aggravarsi dei suoi problemi con
+  motivo: termina con articolo o preposizione
+
+[29] 00:02:49,390 --> 00:02:59,670
+  testo: Nel 1650 aveva iniziato a lavorare al *Comulgatorio*, pubblicato con il suo cognome nel 1655, opera che
+  motivo: termina con articolo o preposizione
+
+[31] 00:03:07,390 --> 00:03:09,030
+  testo: culterana.
+  motivo: frammento molto breve
+
+[35] 00:03:29,150 --> 00:03:34,350
+  testo: Il secondo volume gli costò solo un nuovo richiamo da parte dei gesuiti, ma il
+  motivo: termina con articolo o preposizione
+
+[50] 00:04:54,790 --> 00:04:56,150
+  testo: sparisce.
+  motivo: frammento molto breve
+
+[53] 00:05:12,830 --> 00:05:15,030
+  testo: Introduzione
+  motivo: frammento molto breve
+
+[55] 00:05:21,190 --> 00:05:26,350
+  testo: Una famosa marca automobilistica italiana pubblicizza un modello di punta con
+  motivo: termina con articolo o preposizione
+
+[66] 00:06:30,150 --> 00:06:37,110
+  testo: In Francia, i brevi testi dell’“Oracolo manuale” hanno attirato l’attenzione dei traduttori fin da
+  motivo: termina con articolo o preposizione
+
+[79] 00:08:04,950 --> 00:08:13,310
+  testo: A cosa è dovuto il successo che l’*Oracolo manuale e l’arte della prudenza* riscuote oggi? Non è facile da
+  motivo: termina con articolo o preposizione
+
+[83] 00:08:38,750 --> 00:08:47,030
+  testo: a favore dell'uomo moderno, e lo fece perché nelle sue altre opere aveva cercato di delineare il modello di
+  motivo: termina con articolo o preposizione
+
+[85] 00:08:55,350 --> 00:09:02,190
+  testo: il progetto di un uomo a tutto tondo. In altre parole, non ha voluto rivolgersi in modo specifico a nessuno dei
+  motivo: termina con articolo o preposizione
+
+[88] 00:09:15,870 --> 00:09:23,470
+  testo: ciò che avrebbe dovuto essere un uomo integro. Di certo lui non ne era consapevole, ma rinunciando a
+  motivo: termina con articolo o preposizione
+
+[91] 00:09:37,630 --> 00:09:46,030
+  testo: un passaporto dal barocco di qui all’eternità postmoderna. È questa la caratteristica del genio che
+  motivo: termina con articolo o preposizione
+
+[94] 00:10:00,190 --> 00:10:06,390
+  testo: al lettore moderno, per affrontare con successo il passare dei secoli nelle diverse situazioni e
+  motivo: termina con articolo o preposizione
+
+[95] 00:10:06,430 --> 00:10:13,990
+  testo: circostanze? È difficile rispondere a una domanda così complessa, perché l'arte della prudenza di
+  motivo: termina con articolo o preposizione
+
+[103] 00:11:05,350 --> 00:11:12,990
+  testo: si possono individuare alcune costanti che consentono di delineare, attraverso quei trecento aforismi, un
+  motivo: termina con articolo o preposizione
+
+[106] 00:11:28,350 --> 00:11:35,550
+  testo: nel mutevole e turbolento mondo sociale del XVII secolo. Si tratta, quindi, di una
+  motivo: termina con articolo o preposizione
+
+[112] 00:12:13,550 --> 00:12:20,590
+  testo: regole di vita, sempre caratterizzate dalla capacità di sapere, di sapere come dimenticare, di sapere come affrontare le
+  motivo: termina con articolo o preposizione
+
+[116] 00:12:42,910 --> 00:12:50,150
+  testo: per vivere a lungo, per conquistare tutti, per attirare la benevolenza degli altri, per adorare il
+  motivo: termina con articolo o preposizione
+
+[129] 00:14:18,870 --> 00:14:25,990
+  testo: L'europeo aveva basato il proprio discorso su due metodi di conoscenza che risalivano almeno a
+  motivo: termina con articolo o preposizione
+
+[132] 00:14:41,750 --> 00:14:50,470
+  testo: senza mettere in discussione il modello del personaggio da imitare, sia esso romano, greco o biblico, la
+  motivo: termina con articolo o preposizione
+
+[134] 00:14:58,990 --> 00:15:05,750
+  testo: ciò che non vorresti per te stesso, non lo desiderare nemmeno per gli altri; ciò significa quindi che sia in
+  motivo: termina con articolo o preposizione
+
+[135] 00:15:05,750 --> 00:15:13,390
+  testo: In entrambi i casi c'è una sola soluzione al problema posto, senza menzogne. Il
+  motivo: termina con articolo o preposizione
+
+[138] 00:15:27,270 --> 00:15:34,150
+  testo: variano. È vero però che Gracián è all’origine della modernità e questo gli
+  motivo: termina con articolo o preposizione
+
+[141] 00:15:50,730 --> 00:15:57,270
+  testo: soluzioni nuove, ecco perché gli esempi e le sentenze che costituivano la
+  motivo: termina con articolo o preposizione
+
+[143] 00:16:04,550 --> 00:16:10,910
+  testo: d'altra parte. La decisione è importante perché comporta l'abbandono di un modo di pensare che
+  motivo: termina con articolo o preposizione
+
+[145] 00:16:17,630 --> 00:16:24,110
+  testo: la realtà dei fatti, nell'esperienza pratica e soprattutto nell'utilità delle
+  motivo: termina con articolo o preposizione
+
+[149] 00:16:47,750 --> 00:16:54,750
+  testo: individuale. È molto probabile che nemmeno Gracián ne fosse pienamente consapevole, ma al
+  motivo: termina con articolo o preposizione
+
+[155] 00:17:29,230 --> 00:17:35,870
+  testo: La sua espressione laconica, così assorta, non indica chiaramente come comportarsi in una
+  motivo: termina con articolo o preposizione
+
+[164] 00:18:31,270 --> 00:18:37,790
+  testo: in due momenti o in due luoghi diversi, soluzioni diverse. La forma oscura del
+  motivo: termina con articolo o preposizione
+
+[165] 00:18:37,790 --> 00:18:44,470
+  testo: È proprio questa capacità di aforismo che permette a Gracián di dire le cose a metà, in modo che sia il lettore a
+  motivo: termina con articolo o preposizione
+
+[177] 00:20:05,020 --> 00:20:12,020
+  testo: Definire “oracolo” questo concentrato di intuizioni del vivís, poiché tale è nella sua concisione e
+  motivo: termina con articolo o preposizione
+
+[180] 00:20:28,460 --> 00:20:35,460
+  testo: e impresso nella sua corte. Che questo serva da monito alla ragione nel banchetto dei suoi saggi a
+  motivo: termina con articolo o preposizione
+
+[181] 00:20:35,940 --> 00:20:42,220
+  testo: che registri le porzioni prudenziali che gli verranno servite nelle altre opere per
+  motivo: termina con articolo o preposizione
+
+[190] 00:21:51,280 --> 00:21:58,280
+  testo: non è né utile né piacevole. Il non dichiararsi, poi, crea una sospensione, tanto più quando la maestosità del
+  motivo: termina con articolo o preposizione
+
+[267] 00:29:29,430 --> 00:29:31,430
+  testo: qui evidenziata.
+  motivo: frammento molto breve
+
+[627] 01:01:34,910 --> 01:01:40,190
+  testo: 45 usare
+  motivo: frammento molto breve
+
+[694] 01:08:07,120 --> 01:08:12,430
+  testo: 53 Diligente
+  motivo: frammento molto breve
+
+[952] 01:33:09,200 --> 01:33:15,200
+  testo: anche loro interpretano il ruolo di Don Aire che concilia la grazia universale ma senza mai smettere di
+  motivo: termina con articolo o preposizione
+
+[956] 01:33:33,200 --> 01:33:37,200
+  testo: indica capacità
+  motivo: frammento molto breve
+
+[1193] 01:56:45,250 --> 01:56:50,590
+  testo: presto centosei
+  motivo: frammento molto breve
+
+[1205] 01:57:56,590 --> 01:58:01,900
+  testo: sovranità centosette
+  motivo: frammento molto breve
+
+[1216] 01:59:01,900 --> 01:59:07,900
+  testo: in un altro caso va a monte ma l'incorreggibilità Il problema è che
+  motivo: termina con articolo o preposizione
+
+[1341] 02:11:12,900 --> 02:11:18,900
+  testo: Questa regola di vita non va bene che bisogna sempre mettere in pratica la virtù si disconnette da
+  motivo: termina con articolo o preposizione
+
+[1387] 02:15:44,140 --> 02:15:49,420
+  testo: detestato 125
+  motivo: frammento molto breve
+
+[1435] 02:20:26,700 --> 02:20:31,950
+  testo: nemici 130
+  motivo: frammento molto breve
+
+[1452] 02:22:05,330 --> 02:22:10,740
+  testo: 132 usare
+  motivo: frammento molto breve
+
+[1462] 02:23:04,740 --> 02:23:10,020
+  testo: l'attenzione 133
+  motivo: frammento molto breve
+
+[1552] 02:31:54,420 --> 02:31:56,420
+  testo: ben detto
+  motivo: frammento molto breve
+
+[1657] 02:42:10,160 --> 02:42:16,160
+  testo: il flusso di pensieri verso il soffocamento e bisogna andarci in anticipo prevenga con la maturità del
+  motivo: termina con articolo o preposizione
+
+[1669] 02:43:21,500 --> 02:43:27,500
+  testo: ma mentre il sole tramonta o non sembra o scompare non si avvicini mai a chi gli
+  motivo: termina con articolo o preposizione
+
+[1780] 02:54:18,560 --> 02:54:23,900
+  testo: sospensione 163
+  motivo: frammento molto breve
+
+[1921] 03:08:07,950 --> 03:08:13,950
+  testo: si conservano in tutto il loro splendore la divinità chiede al coro l'umanità intera contribuisce a
+  motivo: termina con articolo o preposizione
+
+[1995] 03:15:16,450 --> 03:15:22,450
+  testo: il danno è irreparabile è molto contingente sbagliare una
+  motivo: termina con articolo o preposizione
+
+[2111] 03:26:34,780 --> 03:26:40,060
+  testo: clacson 197
+  motivo: frammento molto breve
+
+[2112] 03:26:40,060 --> 03:26:46,060
+  testo: non rimanere mai incinta di persone sciocche questo, per chi non lo conoscesse e poi quello che
+  motivo: termina con articolo o preposizione
+
+[2226] 03:37:54,300 --> 03:37:59,620
+  testo: muoiono 209
+  motivo: frammento molto breve
+
+[2258] 03:41:02,860 --> 03:41:08,860
+  testo: nel compiacere e nell'insegnamento occorre tenere presente che
+  motivo: termina con articolo o preposizione
+
+[2352] 03:50:15,040 --> 03:50:21,040
+  testo: e parlano male di tutto che ci sono tanti mostri nell'esteso paese della
+  motivo: termina con articolo o preposizione
+
+[2409] 03:55:54,350 --> 03:55:59,630
+  testo: dell'appassionarsi 228
+  motivo: frammento molto breve
+
+[2449] 03:59:49,540 --> 03:59:54,850
+  testo: sembrare 232
+  motivo: frammento molto breve
+
+[2483] 04:03:08,720 --> 04:03:14,720
+  testo: se l'attenzione è già rivolta al riflesso che cura, ma non previene la delicatezza con cui cerca di
+  motivo: termina con articolo o preposizione
+
+[2577] 04:12:22,960 --> 04:12:28,960
+  testo: di portata non destinare a chi non ha mai si oppone a
+  motivo: termina con articolo o preposizione
+
+[2621] 04:16:38,830 --> 04:16:44,180
+  testo: commento 252
+  motivo: frammento molto breve
+
+[2674] 04:21:52,050 --> 04:21:58,050
+  testo: qui vale davvero tanto la gaffe studiata soprattutto per via della
+  motivo: termina con articolo o preposizione
+
+[2675] 04:21:58,050 --> 04:22:02,050
+  testo: che galanteria! l'unica scorciatoia dei
+  motivo: termina con articolo o preposizione
+
+[2676] 04:22:02,050 --> 04:22:07,300
+  testo: impegni 257
+  motivo: frammento molto breve
+
+[2836] 04:37:55,040 --> 04:38:00,320
+  testo: 275 corrente
+  motivo: frammento molto breve
+
+[2857] 04:39:55,570 --> 04:40:00,910
+  testo: 277 uomo
+  motivo: frammento molto breve
+
+[2890] 04:43:12,160 --> 04:43:18,160
+  testo: non c'è cura più efficace che nelle spie e contro il grimaldello dei
+  motivo: termina con articolo o preposizione
+
+[2892] 04:43:24,160 --> 04:43:29,500
+  testo: 280 giurista
+  motivo: frammento molto breve
+
+[2895] 04:43:41,500 --> 04:43:47,500
+  testo: il peggior premio in circolazione da tutto il mondo ci sono intere nazioni inclini a
+  motivo: termina con articolo o preposizione
+
+[2931] 04:47:13,410 --> 04:47:19,410
+  testo: se va male, si scatena tutto l'odio su se stesso e se va bene, non riesce a
+  motivo: termina con articolo o preposizione
+
+[2955] 04:49:33,220 --> 04:49:38,500
+  testo: 288 vivere
+  motivo: frammento molto breve
+
+[3026] 04:56:26,180 --> 04:56:32,180
+  testo: tanto meglio l'uomo adulto deve cercare di
+  motivo: termina con articolo o preposizione
