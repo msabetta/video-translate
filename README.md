@@ -1,78 +1,78 @@
 # video-translate
 
-Traduce in italiano i sottotitoli di un video YouTube in spagnolo e permette di rivedere il file SRT risultante.
+Translates the subtitles of a Spanish YouTube video into Italian and lets you review the resulting SRT file.
 
-## Contenuto
+## Contents
 
-- `yt_translate_it.py`: scarica i sottotitoli YouTube oppure trascrive l'audio con Whisper, poi traduce in italiano con DeepL.
-- `srt_review.py`: revisione del file SRT, con glossario automatico, unione dei segmenti brevi e correzioni manuali (`--fixes`).
-- `glossario.json`: correzioni automatiche di nomi propri e termini ricorrenti.
-- `correzioni.txt`: correzioni manuali nel formato `vecchio -> nuovo`.
-- `dati/`: file di lavoro, cioè SRT originale e revisionati, report e `revisione_manuale.txt`.
-- `.gitignore`: esclude ambienti virtuali, cache, audio scaricati e file `.env`.
+- `yt_translate_it.py`: downloads YouTube subtitles or transcribes the audio with Whisper, then translates to Italian with DeepL.
+- `srt_review.py`: SRT review, with automatic glossary, merging of short segments and manual corrections (`--fixes`).
+- `glossario.json`: automatic corrections for proper names and recurring terms.
+- `correzioni.txt`: manual corrections in the format `old -> new`.
+- `dati/`: working files, i.e. the original SRT and revised versions, reports and `revisione_manuale.txt`.
+- `.gitignore`: excludes virtual environments, cache, downloaded audio and `.env` files.
 
-## Requisiti
+## Requirements
 
 - Python 3.12
-- ffmpeg installato nel sistema
-- Chiave API DeepL, impostata nella variabile d'ambiente `DEEPL_API_KEY`
+- ffmpeg installed on the system
+- DeepL API key, set in the `DEEPL_API_KEY` environment variable
 
-Installazione delle dipendenze Python:
+Installing the Python dependencies:
 
 ```bash
 pip install youtube-transcript-api yt-dlp faster-whisper deepl numpy huggingface_hub tqdm
 ```
 
-## Uso
+## Usage
 
-### 1. Traduzione del video
+### 1. Translating the video
 
 ```bash
-export DEEPL_API_KEY="la_tua_chiave"
+export DEEPL_API_KEY="your_key"
 python yt_translate_it.py "https://youtu.be/f9KeDAnp79c"
 ```
 
-Opzioni principali:
+Main options:
 
-- `--whisper`: salta i sottotitoli YouTube e usa direttamente Whisper.
-- `--model`: modello Whisper (`tiny`, `base`, `small`, `medium`, `large-v3`). Default: `small`.
-- `-o`: nome del file SRT di output.
+- `--whisper`: skips YouTube subtitles and uses Whisper directly.
+- `--model`: Whisper model (`tiny`, `base`, `small`, `medium`, `large-v3`). Default: `small`.
+- `-o`: name of the output SRT file.
 
-Variabile opzionale `YT_COOKIES_BROWSER` (es. `firefox`, `chrome`): usa i cookie del browser se YouTube risponde con errore 403.
+Optional variable `YT_COOKIES_BROWSER` (e.g. `firefox`, `chrome`): uses the browser's cookies if YouTube returns a 403 error.
 
-### 2. Revisione del file SRT
+### 2. Reviewing the SRT file
 
 ```bash
 python srt_review.py f9KeDAnp79c_it.srt -o f9KeDAnp79c_rev.srt \
     --glossary glossario.json --fixes correzioni.txt --report report.txt
 ```
 
-Opzioni principali:
+Main options:
 
-- `--glossary`: file JSON con le correzioni automatiche.
-- `--fixes`: file con le correzioni manuali.
-- `--no-merge`: non unisce i segmenti brevi.
-- `--report`: file di testo con il riepilogo delle modifiche.
+- `--glossary`: JSON file with the automatic corrections.
+- `--fixes`: file with the manual corrections.
+- `--no-merge`: does not merge short segments.
+- `--report`: text file with a summary of the changes.
 
-## Formato del file di correzioni
+## Format of the corrections file
 
 ```
-# Commenti e righe vuote sono ignorati
-vecchio testo -> nuovo testo
-"testo con -> dentro" -> "nuovo testo"
+# Comments and blank lines are ignored
+old text -> new text
+"text containing -> an arrow" -> "new text"
 ```
 
-Le correzioni sono sostituzioni letterali, sensibili a maiuscole e minuscole, e si applicano dopo l'unione dei segmenti. Il testo da cercare deve quindi corrispondere a quello del file revisionato, come appare in `dati/revisione_manuale.txt`.
+Corrections are literal replacements, case-sensitive, and are applied after segments are merged. The text to search for must therefore match the revised file, as it appears in `dati/revisione_manuale.txt`.
 
-## Flusso di lavoro consigliato
+## Recommended workflow
 
-1. Traduci il video con `yt_translate_it.py`.
-2. Genera il file revisionato con `srt_review.py`, usando glossario e correzioni.
-3. Controlla le righe elencate in `dati/revisione_manuale.txt` e aggiungi le correzioni a `correzioni.txt`.
-4. Rigenera il file revisionato dall'originale, non dal revisionato, così le correzioni manuali vengono riapplicate a partire dal testo originale.
+1. Translate the video with `yt_translate_it.py`.
+2. Generate the revised file with `srt_review.py`, using the glossary and corrections.
+3. Check the lines listed in `dati/revisione_manuale.txt` and add the corrections to `correzioni.txt`.
+4. Regenerate the revised file from the original, not from the revised one, so the manual corrections are reapplied to the original text.
 
-## Note
+## Notes
 
-- Il glossario agisce su singole parole o espressioni. Le frasi tradotte male vanno corrette con `--fixes`.
-- Il download dell'audio di YouTube può violare i termini del servizio: usalo solo per contenuti di cui hai i diritti o per uso personale.
-- Le chiavi API non vanno mai committate: il file `.gitignore` esclude `.env`.
+- The glossary works on single words or expressions. Sentences that were mistranslated must be corrected with `--fixes`.
+- Downloading audio from YouTube may violate the terms of service: use it only for content you have rights to or for personal use.
+- API keys must never be committed: the `.gitignore` file excludes `.env`.
